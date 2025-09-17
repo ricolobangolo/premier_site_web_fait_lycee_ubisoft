@@ -1,0 +1,427 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&display=swap');
+
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background: #EEE;
+/*background: linear-gradient(180deg, rgba(221,221,221,1) 0%, rgba(255,255,255,1) 12%);*/
+}
+
+
+
+
+
+/* CSS NEW */
+
+a {
+  color: #F55416;
+}
+
+#questions {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: #F55416;
+  font-size: .9em;
+  font-weight: 700;
+  padding-left:4.4%;
+  /*display: block;
+  height: 30px;
+  background-color: #FF0000;*/
+}
+
+.question_title {
+  font-size: 1.3em;
+  font-family: 'Krona One';
+  text-align: left;
+  text-decoration: none;
+  margin:0px;
+	color: #333; 
+}
+
+.qcm-bloc-container {
+ 
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  margin-bottom:10px;
+}
+
+.espace {
+  height:200px;
+  width:100%;
+}
+
+
+.ligne_new {
+  border-top: dotted 2px #BBB;
+  height:3px;
+  width:95%;
+  margin-bottom:30px;
+}
+
+#tableau {
+margin-bottom:60px;
+}
+
+#result {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: #fff;
+  font-size: .9em;
+  font-weight: 700;
+  padding-left:4.4%;
+  margin-bottom:50px;
+  /*border-top: dotted 2px #BBB;
+  border-bottom: dotted 2px #BBB;*/
+  height:50px;
+  line-height: 50px;
+  background-color:#c2242b;
+  
+}
+
+.forme_h2 {
+height:10px;
+width:200px;
+background-color:#F55416;
+  position:absolute;
+  top:1.5em;
+  left:32px;
+}
+.forme_h2_2 {
+height:10px;
+width:30px;
+background-color:#750B10;
+  position:absolute;
+  top:1.5em;
+  left:0;
+}
+
+.orange {
+	color: #F55416; 
+}
+
+input[type=submit], #valider {
+  background-color: #F55416;
+  color: white;
+  padding: 12px 20px;
+  margin-left:4.4%;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.4s ease-in-out;
+}
+
+
+
+.overlay {
+  font-size: 1.2em;
+  font-weight: 700;
+  color:#c2242b;
+  width: 1000px;
+  height: 6%;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  margin-left: calc(50% - 500px);
+  margin-bottom:-90px;
+}
+/* FIN CSS NEW */
+
+
+
+
+
+
+
+
+
+
+
+
+.nav_menu {
+    margin-top: 100px;
+  margin-bottom:30px
+}
+.nav_items {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+body::-webkit-scrollbar {
+    width: 12px;
+}
+
+body::-webkit-scrollbar-track {
+    background: white;
+}
+
+body::-webkit-scrollbar-thumb {
+    background-color: black;
+    /*border-radius: 20px;*/
+    border: 3px solid white;
+}
+
+.body-red {
+  background-color: red;
+}
+/*
+.overlay {
+  box-shadow: 0px 0px 40px #999;
+  color: white;
+  font-size: .5em;
+  font-weight: 700;
+  backdrop-filter: blur(4px);
+  background: linear-gradient(90deg, rgba(255,0,249,.5) 0%, rgba(255,0,0,.5) 20%, rgba(255,252,0,.5) 42%, rgba(0,255,21,.5) 61%, rgba(0,168,255,.5) 78%, rgba(0,37,238,.5) 100%);
+  top: 2%;
+  position: fixed;
+  z-index: 100;
+  width: 400px;
+  border-radius: 50px; 
+  height: 6%;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  margin-left: calc(50% - 200px);
+}
+*/
+nav ul, nav ul li {
+  list-style: none;
+  
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+  color: #fff;
+}
+
+.logo1 {
+  margin-top: 7wrem;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+nav {
+  margin-top: 20px;
+  background: #333;
+  border-radius: 10px;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  
+}
+
+
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+
+
+
+.active {
+  background-color: #04AA6D;
+}
+
+.logo2 {
+  width: 260px;
+  float: right;
+  margin-left: 2rem;
+  margin-right: 4rem;
+}
+
+.logo3 {
+  width: 260px;
+  float: left;
+  margin-left: 4rem;
+  margin-right: 2rem;
+}
+
+p {
+  text-align: left;
+  margin: 4rem 4rem;
+  line-height: 1.8rem;
+}
+
+h2 {
+  font-family: 'Krona One';
+  text-align: left;
+  text-decoration: none;
+  margin: 4rem 4rem;
+	color: #c2242b; 
+  position:relative;
+}
+
+h3 {
+  font-family: 'Krona One';
+  text-align: left;
+  text-decoration: none;
+  margin: 4rem 4rem;
+	color: #333333; 
+  position:relative;
+  font-size: 1em;
+}
+
+.marge {
+  text-align: left;
+  margin-left: 6%;
+}
+
+a {
+  text-align: left;
+}
+
+.list-game {
+  column-count: 3;
+  column-gap: 40px;
+  column-rule-style: solid;
+  margin: 4rem;
+
+}
+
+ol {
+    counter-reset: item;
+    margin-left: 50px;
+    padding-left: 0;
+}
+
+li {
+  text-align: left;
+  list-style-type: circle;
+}
+
+.assassin {
+  background-color: #e8e8e8;
+  text-align: center;
+  margin: 4rem 4rem;
+  border-radius: 1rem;
+  padding-top: 1rem;
+  padding-bottom: .2rem;
+}
+
+.assassin p {
+  text-align: center;
+}
+
+
+
+table
+{
+    border-collapse: collapse;
+}
+td, th /* Mettre une bordure sur les td ET les th */
+{
+    border: 1px solid black;
+}
+
+
+.error {
+    border: 1px solid #f00;
+}
+
+
+
+body::-webkit-scrollbar-track {
+    background: white;
+}
+
+.input-qcm {
+  border: 1px solid #888888;
+  border-radius: 5px;
+  padding: 4px;
+  width: 181px;
+  display: inline;
+}
+
+.input-qcm:focus {
+
+  background: whitesmoke;
+  color: #333;
+  outline: none;
+}
+
+
+
+
+
+
+
+/* When moving the mouse over the submit button, add a darker green color */
+input[type=submit]:hover, #valider:hover {
+  background-color: #222831;
+  transition: all 0.4s ease-in-out;
+}
+
+//------ contact
+
+ /* Style inputs with type="text", select elements and textareas */
+input[type=text], select, textarea {
+
+  width: 100%; /* Full width */
+  padding: 12px; /* Some padding */ 
+  border: 1px solid #ccc; /* Gray border */
+  border-radius: 4px; /* Rounded borders */
+  box-sizing: border-box; /* Make sure that padding and width stays in place */
+  margin-top: 6px; /* Add a top margin */
+  margin-bottom: 16px; /* Bottom margin */
+  resize: vertical /* Allow the user to vertically resize the textarea (not horizontally) */
+
+}
+
+.container {
+  border-radius: 5px;
+  background-color:white;
+
+  justify-content: flex-start;
+  align-items: center;
+
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+} 
+
+.boutton{
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+}
+
+#form {
+  display: flex;
+  flex-direction: column;
+  
+}
+
+/* Style the submit button with a specific background color etc */
+/* input[type=submit] {
+  background-color: #00ADB5;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.4s ease-in-out;
+} */
+
+/* When moving the mouse over the submit button, add a darker green color */
+/* input[type=submit]:hover {
+  background-color: #222831;
+  transition: all 0.4s ease-in-out;
+} */
+
+/* Add a background color and some padding around the form */
+
+//-------------

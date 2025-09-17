@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link rel="stylesheet" href="style.css">
+  <link href="style.css" rel="stylesheet" type="text/css" />
+  <link href="style_ultra.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+  <div class="overlay" id="ubi">
+    <h1><span class="orange">Ubisoft :</span> une entreprise du jeu vidéo révolutionnaire</h1>
+  </div>
+<a id="haut"></a>
+<div class="nav_menu">
+        <nav>
+            <ul class="nav_items">
+              <li><a href="index.html">Site principale</a></li>
+              <li><a href="sources.html">Sources</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="infos.html">Propriétaire</a></li>
+              
+            </ul> 
+	    </nav>
+    </div>
+
+  
+	<h2>Contactez-nous... <span class="orange">///</span><span class="forme_h2_2"></span><span class="forme_h2"></span></h2>
+  <center>
+  <a href="#assassin"><img src="img/assassin-logo.png"></a>
+  </center>
+  
+  <div class="container">
+
+		<form id="form">
+
+			<label for="fname">Nom</label>
+      <input type="text" id="fname" name="name"><br />
+
+      <label for="lname">Prénom</label>
+      <input type="text" id="lname" name="lastname"><br />
+
+      <label for="subject">Sujet</label>
+      <textarea id="subject" name="subject" placeholder="Votre question..." style="height:200px"></textarea><br />
+       <div class="boutton">
+      <input type="submit" value="Submit">
+    
+    </form>
+</div> 
+
+  
+
+<script>
+
+  // Récupération du formulaire 
+  const form_name = document.querySelector('#form')
+
+  // Lors de l'envoi du formulaire, on appel la fonction submit
+  form_name.addEventListener('submit', submit)
+
+  // Déclaration de la fonction submit()
+  function submit(event)
+  {
+    // On annule l'action d'envoi du formulaire afin de pouvoir traiter les données
+    event.preventDefault()
+    // Message d'alerte
+    alert('Le formulaire va être envoyé sans traitement !')
+  }
+
+</script>
+</body>
+</html>

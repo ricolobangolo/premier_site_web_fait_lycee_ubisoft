@@ -1,0 +1,119 @@
+
+
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover:not(.active) {
+  background-color: #111;
+}
+
+.active {
+  background: rgb(164,3,123);
+background: linear-gradient(207deg, rgba(164,3,123,1) 0%, rgba(252,255,0,1) 0%, rgba(239,255,0,1) 88%, rgba(255,0,124,1) 100%);
+}
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&display=swap');
+
+.nav_menu {
+    margin-top: 100px;
+}
+.nav_items {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+body::-webkit-scrollbar {
+    width: 12px;
+}
+
+body::-webkit-scrollbar-track {
+    background: white;
+}
+
+body::-webkit-scrollbar-thumb {
+    background-color: black;
+    border-radius: 20px;
+    border: 3px solid white;
+}
+
+.body-red {
+  background-color: red;
+}
+
+.overlay {
+  box-shadow: 0px 0px 40px #999;
+  color: white;
+  font-size: .5em;
+  font-weight: 700;
+  backdrop-filter: blur(4px);
+  background: linear-gradient(90deg, rgba(255,0,249,.5) 0%, rgba(255,0,0,.5) 20%, rgba(255,252,0,.5) 42%, rgba(0,255,21,.5) 61%, rgba(0,168,255,.5) 78%, rgba(0,37,238,.5) 100%);
+  top: 2%;
+  position: fixed;
+  z-index: 100;
+  width: 400px;
+  border-radius: 50px; 
+  height: 6%;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  margin-left: calc(50% - 200px);
+}
+
+
+
+
+.footer-distributed {
+  background-color: #292c2f;
+  box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.12);
+  box-sizing: border-box;
+  width: 100%;
+  text-align: left;
+  font: normal 16px sans-serif;
+  padding: 45px 50px;
+}
+
+.footer-distributed .footer-left p {
+  color: #8f9296;
+  font-size: 14px;
+  margin: 0;
+}
+@media (max-width: 600px) {
+  .footer-distributed .footer-left, .footer-distributed .footer-right {
+    text-align: center;
+  }
+  .footer-distributed .footer-right {
+    float: none;
+    margin: 0 auto 20px;
+  }
+  .footer-distributed .footer-left p.footer-links {
+    line-height: 1.8;
+  }
+}
+
+
+
